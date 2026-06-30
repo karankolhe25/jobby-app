@@ -1,0 +1,39 @@
+.login-cont{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:url(https://img.magnific.com/premium-photo/purple-background-with-white-lines-purple-background_1293392-5802.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: cover;
+    padding: 10px;
+}
+.login-form{
+    width:40%;
+    height: 60%;
+    background:#ffffff;
+    padding:40px;
+    border-radius:16px;
+    display:flex;
+    flex-direction:column;
+    box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+@media (max-width:768px){
+
+.login-cont{
+    flex-direction:column;
+    padding:20px;
+}
+
+.login-cont img{
+    width:180px !important;
+    margin-right:0 !important;
+    margin-bottom:25px;
+}
+
+.login-form{
+    width:100%;
+    height:auto;
+}
+
+}

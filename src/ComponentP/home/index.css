@@ -1,0 +1,77 @@
+.home-cont{
+    width: 100%;
+    height: 90vh;
+     background-image:url("https://assets.ccbp.in/frontend/react-js/home-lg-bg.png");
+    background-size:cover;
+    background-position:center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-left: 80px;
+}
+
+.home-cont h1{
+    color:white;
+    font-size:55px;
+    width:45%;
+    font-weight:bold;
+}
+
+.home-cont p{
+
+    color:#d7dfe9;
+    width:40%;
+    font-size:20px;
+    line-height:35px;
+    margin-top:20px;
+}
+
+.home-cont a{
+
+    width:170px;
+    text-align:center;
+    margin-top:20px;
+    font-size:18px;
+    padding:10px;
+    text-decoration:none;
+}
+
+@media(max-width:768px){
+
+.home-cont{
+
+    padding:30px;
+    align-items:center;
+    text-align:center;
+}
+
+.home-cont h1{
+
+    width:100%;
+    font-size:35px;
+}
+
+.home-cont p{
+
+    width:100%;
+    font-size:18px;
+}
+}
+
+@media (max-width:768px){
+
+.home-cont h1{
+    font-size:32px;
+}
+
+.home-cont p{
+    width:90%;
+    font-size:16px;
+}
+
+.find-btn{
+    width:80%;
+}
+
+}
