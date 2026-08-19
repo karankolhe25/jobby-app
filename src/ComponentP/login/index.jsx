@@ -35,7 +35,7 @@ const Login = () => {
             method: "Post",
             body: JSON.stringify(userDetails)
         }
-        try {
+        try { 
             const response = await fetch(api, option);
             const data = await response.json();
 
